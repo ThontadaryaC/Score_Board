@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Score Card Board</title>
+</head>
+<body>
+  <div class="main-wrapper">
+    <div class="container">
+      <div class="score-card">
+        <h1>Home</h1>
+        <div class="display" id="sc1-el">0</div>
+        <div class="button-group">
+          <button onclick="add1Home()">+1</button>
+          <button onclick="add2Home()">+2</button>
+          <button onclick="add3Home()">+3</button>
+        </div>
+      </div>
+
+      <div class="score-card">
+        <h1>Guest</h1>
+        <div class="display" id="sc2-el">0</div>
+        <div class="button-group">
+           <button onclick="add1Guest()">+1</button>
+           <button onclick="add2Guest()">+2</button>
+           <button onclick="add3Guest()">+3</button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="reset-container">
+      <button class="reset-btn" onclick="resetScore()">Reset Game</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

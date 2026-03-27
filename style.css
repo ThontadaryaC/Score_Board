@@ -1,0 +1,118 @@
+/* General Reset & Background */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1b1b32; /* Fallback color */
+  background-image: url(basketball-court-ball-spotlights-scoreboard-poster-vector-illustration-76773700.webp);
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-wrapper {
+  width: 95%;
+  max-width: 800px;
+}
+@font-face{
+  font-family: Digital-7 Mono;
+  src:url(digital-7\ \(mono\).ttf)
+
+}
+.container {
+  background:linear-gradient(darkblue,white);
+  background-size: cover;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: row; /* Horizontal on Laptops/Tablets */
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+h1 {
+  color: white;
+  font-size: clamp(2rem, 5vw, 4rem); /* Responsive font size */
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Score Display */
+.display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  color: #F94F6D;
+  font-size: 80px;
+  font-family: Digital-7 Mono, monospace;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto 30px auto;
+  border-radius: 10px;
+  text-shadow: 0 0 10px orange;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 15px;
+  background: black;
+  color: white;
+  border: 2px solid white;
+  border-radius: 5px;
+  font-family: Digital-7 Mono, monospace;
+  box-shadow: 2px 2px 1px grey;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: white;
+  color: darkblue;
+}
+
+/* Reset Section */
+.reset-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.reset-btn {
+  background-color: #f94f6d;
+  border: none;
+  font-size: 1.2rem;
+  padding: 15px 40px;
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column; /* Stack vertically on phones */
+    gap: 50px;
+    padding: 30px 10px;
+  }
+  
+  .display {
+    height: 120px;
+    width: 120px;
+    font-size: 60px;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+}
